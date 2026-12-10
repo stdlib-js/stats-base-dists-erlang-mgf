@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-01)
+## Unreleased (2026-12-10)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`4ed94de`](https://github.com/stdlib-js/stdlib/commit/4ed94de6f1fdc8791b3a08e0719bb42a235db439) - **refactor:** use `constants/float64/nan` in `stats/base/dists/erlang/mgf` [(#17112)](https://github.com/stdlib-js/stdlib/pull/17112) _(by Razeen Shaheed)_
 -   [`9b56db6`](https://github.com/stdlib-js/stdlib/commit/9b56db6cc5eebc880890d283831df366913e55ea) - **test:** migrate `stats/base/dists/erlang/mgf` to ULP-based assertions [(#15632)](https://github.com/stdlib-js/stdlib/pull/15632) _(by Philipp Burckhardt, Athan Reines)_
 -   [`b8c28ee`](https://github.com/stdlib-js/stdlib/commit/b8c28ee715091e82fec21000a95fdb33fabed2fc) - **style:** add missing decimal [(#12937)](https://github.com/stdlib-js/stdlib/pull/12937) _(by Philipp Burckhardt)_
 -   [`dbe4c82`](https://github.com/stdlib-js/stdlib/commit/dbe4c820ea98330253b4054a5bc9b04b2293415b) - **docs:** propagate fixes to sibling packages [(#12677)](https://github.com/stdlib-js/stdlib/pull/12677) _(by Philipp Burckhardt, Athan Reines)_
@@ -27,10 +28,11 @@
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Philipp Burckhardt
+-   Razeen Shaheed
 
 </section>
 
